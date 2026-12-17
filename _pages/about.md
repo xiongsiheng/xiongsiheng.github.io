@@ -26,6 +26,7 @@ My research focuses on improving long-horizon reasoning and decision-making in l
 
 <div class="news-scroll" markdown="1">
 
+- **2026.12**  Two papers accepted to ICLR 2027.
 - **2026.11**  We released [SWE-Cloud](https://awslabs.github.io/swe-cloud/site/), a benchmark for coding agents on cloud engineering tasks.
 - **2026.11**  I defended my Ph.D. dissertation ([slides](files/phd_slides.pdf)).
 - **2026.10**  I was invited to serve as an Area Chair for ACL Rolling Review (ARR).
@@ -44,7 +45,7 @@ My research focuses on improving long-horizon reasoning and decision-making in l
 
 ### Long-Horizon LLM Agents
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2026</div><img src='images/DIVE.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/DIVE.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [DIVE: Unlocking Self-Improvement in Frozen Language Models Through Diversity-Driven Skill Evolution](https://arxiv.org/pdf/2608.12486) \\
@@ -137,6 +138,7 @@ Compressor-Retriever is a model-agnostic architecture for lifelong context manag
 # Selected Publications
 
 ## Conference Papers
+- ``ICLR 2027`` [DIVE: Unlocking Self-Improvement in Frozen Language Models Through Diversity-Driven Skill Evolution](https://arxiv.org/pdf/2608.12486) **Siheng Xiong**, Ali Payani, Oguzhan Gungordu, Faramarz Fekri [[Repo]]()
 - ``EMNLP 2026`` [Adaptive Information Control for Search-Augmented LLM Reasoning](https://arxiv.org/pdf/2602.01672) **Siheng Xiong**, Oguzhan Gungordu, James C. Kerce, Faramarz Fekri [[Repo]](https://github.com/xiongsiheng/DeepControl)
 - ``ICML 2026`` <span style="color:red">(Spotlight)</span> [Long-Context Modeling with Dynamic Hierarchical Sparse Attention for Memory-Constrained LLM Inference](https://arxiv.org/pdf/2510.24606) **Siheng Xiong**, Joe Zou, Faramarz Fekri, Yae Jee Cho [[Repo]](https://github.com/xiongsiheng/DHSA)
 - ``ICML 2026`` [Planning through World Model for Automated Heuristic Design via Self-Evolving LLMs](https://arxiv.org/pdf/2601.20539) Oguzhan Gungordu, **Siheng Xiong**, Faramarz Fekri [[Repo]](https://github.com/oguzhangungordu/PathWise)
@@ -156,7 +158,6 @@ Compressor-Retriever is a model-agnostic architecture for lifelong context manag
 - ``NeurIPS 2025 @ ER`` [Long-Context Modeling with Dynamic Hierarchical Sparse Attention for On-Device LLMs](https://openreview.net/pdf?id=pvrHkHRVx3) **Siheng Xiong**, Joe Zou, Faramarz Fekri, Yae Jee Cho [[Repo]](https://github.com/xiongsiheng/DHSA)
 
 ## Preprints
-- ``Preprint 2026`` [DIVE: Unlocking Self-Improvement in Frozen Language Models Through Diversity-Driven Skill Evolution](https://arxiv.org/pdf/2608.12486) **Siheng Xiong**, Ali Payani, Oguzhan Gungordu, Faramarz Fekri [[Repo]]()
 - ``Preprint 2026`` [EPOCH: Coverage-Aware Evolution with Experiential Preference Optimization for LLM-based Automated Heuristic Design](https://arxiv.org/pdf/2610.17379) Oguzhan Gungordo, Ayse Tursucular, **Siheng Xiong**, Faramarz Fekri [[Repo]]()
 - ``Preprint 2026`` [Evaluator-in-the-Loop Monte Carlo Tree Search via LLM Agents for Motif Scaffolding in Protein Design](https://arxiv.org/pdf/2610.02924) Haotian Hu, Oguzhan Gungordo, **Siheng Xiong**, Faramarz Fekri [[Repo]]()
 - ``Preprint 2026`` [MOSAIC: Adversarial Co-evolution of Specialist Heuristics and Problem Instances for LLM-based Automated Heuristic Design](https://arxiv.org/pdf/2608.07544) Oguzhan Gungordu, **Siheng Xiong**, Faramarz Fekri [[Repo]]()
